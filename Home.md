@@ -1,1 +1,1 @@
-Welcome to the Mash-Up-15th-Server-k8s-Study wiki!
+k8s팀 스터디 중 나온 질문들을 정리한 페이지입니다.
